@@ -72,3 +72,13 @@ iPhone、安卓、华为、Mac 都能搜到，免驱，不用装驱动。共享�
 ## 作者
 
 𝕏 @earlchen001，有需要可以 𝕏 上面联系我。
+
+## 界面一览
+
+![总览](screenshots/overview-full.png)
+![常用设置](screenshots/settings.png)
+![队列](screenshots/queue.png)
+![作业](screenshots/jobs.png)
+![网络](screenshots/network.png)
+![诊断](screenshots/diagnose.png)
+![说明](screenshots/about.png)
